@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Prototype decisions
+- All data is mock (src/lib/mock-data.ts); no real sending, Gmail or Sheets — the app is a simulation prototype.
+- Pause state and settings live in React context (src/lib/campaign.tsx) wrapped in __root; prototype needs no persistence.
+- Queue filters (pays, statut) live in URL search params.
